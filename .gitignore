@@ -1,0 +1,17 @@
+# Local conda environment
+.env/
+.env-anime/
+.conda/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
